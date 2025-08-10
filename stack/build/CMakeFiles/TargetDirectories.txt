@@ -1,0 +1,3 @@
+C:/Users/Administrator/Desktop/0810/stack/build/CMakeFiles/0810-stack.dir
+C:/Users/Administrator/Desktop/0810/stack/build/CMakeFiles/edit_cache.dir
+C:/Users/Administrator/Desktop/0810/stack/build/CMakeFiles/rebuild_cache.dir

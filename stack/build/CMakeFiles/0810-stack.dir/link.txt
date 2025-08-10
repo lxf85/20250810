@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\0810-stack.dir/objects.a
+C:\Users\Administrator\Downloads\x86_64-15.1.0-release-win32-seh-ucrt-rt_v12-rev0\mingw64\bin\ar.exe qc CMakeFiles\0810-stack.dir/objects.a @CMakeFiles\0810-stack.dir\objects1.rsp
+C:\Users\Administrator\Downloads\x86_64-15.1.0-release-win32-seh-ucrt-rt_v12-rev0\mingw64\bin\gcc.exe -g -Wl,--whole-archive CMakeFiles\0810-stack.dir/objects.a -Wl,--no-whole-archive -o 0810-stack.exe -Wl,--out-implib,lib0810-stack.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\0810-stack.dir\linkLibs.rsp

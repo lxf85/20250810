@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/Administrator/Desktop/0810/stack/build",
+  "command": "C:\\Users\\Administrator\\Downloads\\x86_64-15.1.0-release-win32-seh-ucrt-rt_v12-rev0\\mingw64\\bin\\gcc.exe   -g -o CMakeFiles\\0810-stack.dir\\Src\\stack.c.obj -c C:\\Users\\Administrator\\Desktop\\0810\\stack\\Src\\stack.c",
+  "file": "C:/Users/Administrator/Desktop/0810/stack/Src/stack.c",
+  "output": "CMakeFiles/0810-stack.dir/Src/stack.c.obj"
+},
+{
+  "directory": "C:/Users/Administrator/Desktop/0810/stack/build",
+  "command": "C:\\Users\\Administrator\\Downloads\\x86_64-15.1.0-release-win32-seh-ucrt-rt_v12-rev0\\mingw64\\bin\\gcc.exe   -g -o CMakeFiles\\0810-stack.dir\\Src\\main.c.obj -c C:\\Users\\Administrator\\Desktop\\0810\\stack\\Src\\main.c",
+  "file": "C:/Users/Administrator/Desktop/0810/stack/Src/main.c",
+  "output": "CMakeFiles/0810-stack.dir/Src/main.c.obj"
+}
+]
